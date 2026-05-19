@@ -1,0 +1,159 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+% Version 3.0 (December 17, 2022)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@latextemplates.com)
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	%a4paper, % Uncomment for A4 paper size (default is US letter)
+	11pt, % Default font size, can use 10pt, 11pt or 12pt
+]{resume} % Use the resume class
+
+\usepackage{times} % Use Times New Roman font
+\usepackage{xcolor} % For color definitions
+\usepackage{hyperref} % For hyperlinks
+\usepackage{tabularx} % For auto-wrapping table columns
+\hypersetup{colorlinks=true, urlcolor=teal, linkcolor=teal} % Teal color without boxes
+
+%------------------------------------------------
+
+\name{DUONG QUANG DUY} % Your name to appear at the top
+
+% You can use the \address command up to 3 times for 3 different addresses or pieces of contact information
+% Any new lines (\\) you use in the \address commands will be converted to symbols, so each address will appear as a single line.
+
+\address{Ho Chi Minh city \\ Vietnam} % Main address
+
+% \address{123 Pleasant Lane \\ City, State 12345} % A secondary address (optional)
+
+\address{0834187002 \\ duy.duongfebruary@gmail.com} % Contact information
+
+\address{LinkedIn: \href{https://www.linkedin.com/in/bduykduongu/}{Link} \\ Github: \href{https://github.com/hcmutduygit}{hcmutduygit}} % LinkedIn and GitHub links
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+	\textbf{Ho Chi Minh City University of Technology} (VNU-HCMUT) \hfill \textit{October 2022 - Present} \\ 
+	\textbf{BS in Mechatronics Engineering}, Elite Honors Program --- Expected Graduation: July 2025\\
+	\textbf{Overall GPA: }3.4/4.0 | \href{https://drive.google.com/file/d/1wDjrZQBXXiyH6jTcgNDNPof7LkhIycrS/view?usp=sharing}{[Academic transcript]} \\
+	\textbf{English Certification: } TOEIC LR 900/990 \href{https://drive.google.com/file/d/1RrZa67TolwvIeFOOvKkZOn2JyH1rgzEl/view?usp=sharing}{[Certificate Link]} \\
+	\textbf{Technically-focused: } Mechatronics Engineer with comprehensive skills in Autonomous Mobile Robots, including mechanical design, electrical integration, and ROS/ROS2-based system development. \\
+	\textbf{Interested positions: } SLAM / Navigation Engineer
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	SKILLS SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Skills}
+	\begin{tabularx}{\textwidth}{@{} >{\bfseries}l @{\hspace{6ex}} X @{}}
+		Software & AutoCAD, Inventor, SolidWorks, Gazebo, MATLAB, STM32CubeIDE, Proteus, Visual Studio Code, Logic 2, MPLAB X IDE, Cura \\
+		Programming & Python, C, C++, MATLAB \\
+		OS & Linux (Ubuntu, Fedora, Armbian), Windows \\
+		Control Systems & PID Control \\
+		ROS/ROS2 & Humble, Foxy, Noetic, Melodic, Node Lifecycle, Hardware Interface \\
+		Robotics (AMR platform) & Mobile Robot Kinematics, 2D Mapping, Robot Localization, Path Planning, Navigation Stack, Behavior Trees \\
+		SBC & Orange Pi PC Plus, Jetson Nano, Jetson TX2, Jetson AGX Xavier \\
+		MCU & Arduino (Arduino), ESP (NodeMCU), PIC (Microchip), STM32 (STM) \\
+		Peripheral Protocol & GPIO, UART, I2C, SPI, CAN bus \\
+		Electrical Hardware & Soldering \& Prototyping, Component Selection, Sensor Integration, Electrical Wiring Design, Circuit Calculations (Voltage Divider, Isolation), Battery Capacity Calculation, IEC Standard Electrical Drawings \\
+		Mechanical & Operate 3D Printing Machine, Operate Milling Machine, Operate Laser Cutting Machine, Motor Sizing Calculations (Torque, Speed, Payload), Sheet Metal Design and fully manufacturable \\
+		Soft Skills & LaTeX, Git workflow, CLI, SSH, Remote Desktop, Adobe Photoshop, MS Office (Word, Excel, PowerPoint), AI Tools
+	\end{tabularx}
+
+\end{rSection}
+
+\begin{rSection}{Mobile robot projects}
+%------------------------------------------------
+	\begin{rSubsection}{Design of a mobile robot for application in a Public Administration Service Center}{Jan 2026 - Present}{Capstone Project}{}
+		\item Performed motor sizing calculations, developed a fully manufacturable 3D model with Sheet Metal design, and generated standardized fabrication drawings for laser cutting and CNC processes.
+		\item Designed the electrical system featuring sensor data acquisition, voltage division circuits, and robust electrical isolation to ensure operational safety.
+		\item Programmed production-grade ROS 2 source code utilizing Node Lifecycle, ros2\_control, and custom Hardware Interfaces for reliable real-time hardware abstraction.
+		\item Implemented 2D mapping and environment profiling utilizing SLAM Toolbox. \href{https://youtu.be/kdNlvN76Oms?si=-vzIC8MqAd8y0USE}{[Video]}
+		\item Deployed AMCL and Nav2 stack for indoor autonomous navigation, configuring A* for global path planning and Regulated Pure Pursuit for local trajectory tracking. \href{https://youtu.be/kOLkMRJZKV8?si=9e1tHUll1jEEZFhN}{[Video]}
+		\item \href{https://github.com/hcmutduygit/carrierbot_ws}{[GitHub Repository]}
+	\end{rSubsection}
+%----------------------------------------------------------------------------------------
+%	PROJECTS SECTION
+%----------------------------------------------------------------------------------------
+\end{rSection}
+\begin{rSection}{Other Key Projects}
+	\begin{rSubsection}{Automated To-do list {\normalfont (Personal Project)}}{Oct 2023 - Nov 2023}{}{}
+		\item Built a terminal-based task management system in C with task scheduling and calendar integration.
+		\item \href{https://github.com/hcmutduygit/To-do-list-app}{[GitHub Repository]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{IoT Plant Growing and Protecting System {\normalfont (Personal Project)}}{Jul 2023 - Oct 2023}{}{}
+		\item Developed an IoT plant monitoring system using Arduino sensors (light, moisture, pH, rainfall) with automated roof/watering control and smartphone app integration via ESP8266 UART communication from everywhere.
+		\item \href{https://github.com/hcmutduygit/SmartGarden}{[GitHub Repository]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{Traffic Light Control System {\normalfont (Group Project)}}{Apr 2025 - May 2025}{}{}
+		\item Designed a traffic light control system using PIC16F887 microcontroller with interrupts, timers, UART, and I2C communication, featuring PyQT6 GUI and Proteus simulation.
+		\item \href{https://github.com/duvohuu/Traffic_Light_System}{[GitHub Repository]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{Automatic Rotary Table Control System {\normalfont (Group Project)}}{Apr 2025 - May 2025}{}{}
+		\item Designed and implemented a hard-wired logic control system for automatic CW/CCW rotation of an industrial rotary table via position sensors, without microcontrollers. Selected electrical components, assembled the panel, and achieved reliable operation with full electrical safety compliance.
+		\item \href{https://youtu.be/xvk47S3KO74?si=9jmEwzM-hdAPLjeD}{[Project Demonstration Video]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{Kinematic Modeling \& Motion Simulation of 3-DOF Manipulator {\normalfont (Group Project)}}{Apr 2025 - May 2025}{}{}
+		\item Developed kinematic models and motion simulations for a 3-DOF robotic arm to perform letter-writing tasks with precise trajectory tracking.
+		\item \href{https://youtu.be/eX1qE90ZBqs?si=Dxx-wp6d1OUprDIS}{[Project Simulation Video]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{Line-Following Robot for Color-Based Goods Distribution {\normalfont (Group Project)}}{Aug 2025 - Dec 2025}{}{}
+		\item Designed and built a line-following robot with color-based sorting capabilities, including 3D modeling with Inventor, manufacturing drawings, and complete system integration.
+		\item \href{https://drive.google.com/drive/folders/1CFlNMgjGbGK8IcmbCrp2Fd6JL-QAcGzL?usp=sharing}{[Project Report and Drawings]}
+	\end{rSubsection}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	ACTIVITIES SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Activities}
+
+	\begin{itemize}
+		\item \textbf{Student Scientific Research Prize EUREKA} (October 2025) --- Participated in student scientific research competition with project titled "Mobile Robot Supporting Digital Transformation in Schools: Reception"
+		\item \textbf{Volunteer Support for 2000 VND Rice Stall} (Dien Hong, HCM city) --- Food preparation, cooking, serving, and cleanup for underprivileged individuals
+		\item \textbf{Mid-Autumn Festival Organization} (Di An, HCM city) --- Organized a 2-day 1-night Mid-Autumn Festival for children at Que Huong Humanitarian Center
+		\item \textbf{Blood Donation} --- Voluntary blood donation at Ho Chi Minh City University of Technology		
+		\item \textbf{Martyrs' Cemetery Maintenance} --- Volunteer cleanup and maintenance work at Ho Chi Minh City Martyrs' Cemetery	
+	\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	ACADEMIC ACHIEVEMENTS SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Academic Achievements}
+	\textbf{Learning Encouragement Scholarship} (Semester 2, 2023-2024) \\
+	\textbf{Mechanical Engineering Scholarship} (2025-2026) \\
+	\textbf{Published Research - HUTECH 2026 Young Scientists Conference: }"Design of Autonomous Reception Robot System Applying Line-of-Sight Algorithm", \textit{Published: 14/5/2026} \href{https://drive.google.com/drive/u/0/folders/1qjAn4XJIcrC9L10EvguGtEjPL3dB2LYf}{[View Publication]}
+ 
+\end{rSection}
+
+\end{document}
