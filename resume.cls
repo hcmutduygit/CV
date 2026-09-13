@@ -149,3 +149,38 @@
 	\end{list}
 	\vspace{0.5em} % Vertical whitespace after the end of the list
 }
+
+% Work-experience entry without a bullet list (for entries with no description)
+\newenvironment{rSubsectionNoItems}[4]{
+	\textbf{#1} \hfill {#2}
+	\ifthenelse{\equal{#3}{}}{}{
+		\\
+		\textit{#3} \hfill \textit{#4}
+	}%
+}{}
+
+% Compact work-experience entry for short lists such as activities
+\newenvironment{rCompactSubsection}[4]{
+	\textbf{#1} \hfill {#2}
+	\ifthenelse{\equal{#3}{}}{}{
+		\\
+		\textit{#3} \hfill \textit{#4}
+	}%
+	\vspace{-0.15em}
+	\begin{list}{$\cdot$}{\leftmargin=0em}
+		\setlength{\itemsep}{-0.5em} \vspace{-0.5em}
+}{
+	\end{list}
+	\vspace{-0.15em}
+}
+
+% Compact entry without a bullet list (for awards and short achievements)
+\newenvironment{rCompactSubsectionNoItems}[4]{
+	\textbf{#1} \hfill {#2}
+	\ifthenelse{\equal{#3}{}}{}{
+		\\
+		\textit{#3} \hfill \textit{#4}
+	}%
+}{
+	\vspace{0.15em}
+}

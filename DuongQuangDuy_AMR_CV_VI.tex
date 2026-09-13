@@ -1,0 +1,150 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+% Version 3.0 (December 17, 2022)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@latextemplates.com)
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%\tPACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	%a4paper, % Uncomment for A4 paper size (default is US letter)
+	11pt, % Default font size, can use 10pt, 11pt or 12pt
+]{resume} % Use the resume class
+
+\usepackage[T5]{fontenc} % Vietnamese font encoding
+\usepackage[utf8]{inputenc} % UTF-8 input encoding
+\usepackage[vietnamese]{babel} % Vietnamese hyphenation and names
+\usepackage{times} % Use Times New Roman font
+\usepackage{xcolor} % For color definitions
+\usepackage{hyperref} % For hyperlinks
+\usepackage{tabularx} % For auto-wrapping table columns
+\hypersetup{colorlinks=true, urlcolor=teal, linkcolor=teal} % Teal color without boxes
+
+%------------------------------------------------
+
+\name{DUONG QUANG DUY} % Your name to appear at the top
+
+% You can use the \address command up to 3 times for 3 different addresses or pieces of contact information
+% Any new lines (\\) you use in the \address commands will be converted to symbols, so each address will appear as a single line.
+
+\address{Thành phố Hồ Chí Minh \\ Việt Nam} % Main address
+
+% \address{123 Pleasant Lane \\ City, State 12345} % A secondary address (optional)
+
+\address{0834187002 \\ duy.duongfebruary@gmail.com} % Contact information
+
+\address{LinkedIn: \href{https://www.linkedin.com/in/bduykduongu/}{Liên kết} \\ Github: \href{https://github.com/hcmutduygit}{hcmutduygit}} % LinkedIn and GitHub links
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%\tEDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Học vấn}
+	\textbf{Ho Chi Minh City University of Technology} (VNU-HCMUT) \hfill \textit{Tháng 10/2022 - Nay} \\ 
+	\textbf{Cử nhân Kỹ thuật Cơ điện tử}, Dự kiến tốt nghiệp: Tháng 8/2026\\
+	\textbf{GPA tổng: }3.4/4.0 | \href{https://drive.google.com/file/d/1UR1bqjuthgWhBPGYBvYmn2tQU1F6ASI4/view?usp=sharing}{[Bảng điểm học tập]} \\
+	\textbf{Chứng chỉ tiếng Anh: } TOEIC LR 900/990 \href{https://drive.google.com/file/d/1RrZa67TolwvIeFOOvKkZOn2JyH1rgzEl/view?usp=sharing}{[Link chứng chỉ]} \\
+	\textbf{Định hướng cơ khí: } Sinh viên Kỹ thuật Cơ điện tử với thế mạnh về thiết kế cơ khí, mô hình CAD có thể chế tạo, bản vẽ gia công, thiết kế tấm kim loại và giải quyết vấn đề theo định hướng sản xuất. \\
+	\textbf{Vị trí quan tâm: } Kỹ sư Cơ khí / Kỹ sư Thiết kế Cơ khí / Kỹ sư Sản xuất
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%\tSKILLS SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Kỹ năng}
+	\begin{tabularx}{\textwidth}{@{} >{\bfseries}l @{\hspace{6ex}} X @{}}
+		Phần mềm & AutoCAD Mechanical, AutoCAD Electrical, Autodesk Inventor, SolidWorks, MATLAB, STM32CubeIDE, Proteus, Visual Studio Code, MPLAB X IDE, Cura \\
+		Cơ khí & Vận hành máy in 3D, vận hành máy phay, vận hành máy cắt laser, tính toán chọn động cơ (mô-men xoắn, tốc độ, tải trọng), thiết kế tấm kim loại và có thể chế tạo hoàn chỉnh \\
+		Phần cứng điện & Hàn và tạo mẫu, lựa chọn linh kiện, tích hợp cảm biến, thiết kế đi dây điện, tính toán mạch (chia áp, cách ly), tính toán dung lượng pin, bản vẽ điện theo tiêu chuẩn IEC \\
+		Lập trình & Python, C, C++, MATLAB \\
+		Hệ thống điều khiển & Điều khiển PID \\
+		Vi điều khiển & Arduino (Arduino), ESP (NodeMCU), PIC (Microchip), STM32 (STM) \\
+		Giao thức truyền thông & GPIO, UART, I2C, SPI, CAN, MQTT \\
+		Kỹ năng mềm & LaTeX, quy trình Git, CLI, SSH, Remote Desktop, Adobe Photoshop, MS Office (Word, Excel, PowerPoint), công cụ AI
+	\end{tabularx}
+
+\end{rSection}
+
+\begin{rSection}{Dự án tiêu biểu}
+%------------------------------------------------
+	\begin{rSubsection}{Thiết kế hệ thống truyền động cơ khí cho máy ép bùn}{Tháng 3/2025 - Tháng 5/2025}{}{}
+		\item Thiết kế và tính toán một hệ thống truyền động công nghiệp hoàn chỉnh, bao gồm bộ truyền đai chữ V và hộp giảm tốc bánh răng nghiêng một cấp.
+		\item Thực hiện các tính toán kỹ thuật cho vít tải với lực vòng 2800 N, đồng thời kiểm tra độ tin cậy thông qua phân tích bền mỏi và bền tĩnh cho trục, bánh răng và ổ lăn theo tiêu chuẩn Việt Nam và quốc tế.
+		\item Phát triển bản vẽ kỹ thuật 2D và bản vẽ lắp bằng AutoCAD Mechanical.
+		\href{https://drive.google.com/drive/folders/1cp4PtbWV6sfYhFvnxTD8iAdb8N9wupog}{[Liên kết dự án]}
+	\end{rSubsection}
+%------------------------------------------------
+	\begin{rSubsection}{Hệ thống điều khiển bàn xoay tự động}{Tháng 4/2025 - Tháng 5/2025}{}{}
+		\item Thiết kế và triển khai hệ thống điều khiển logic đấu dây cứng cho chuyển động quay thuận/ngược tự động của một bàn xoay công nghiệp thông qua cảm biến vị trí, không dùng vi điều khiển. Lựa chọn linh kiện điện, lắp ráp tủ điện và đạt vận hành ổn định với đầy đủ yêu cầu an toàn điện.
+		\href{https://youtu.be/xvk47S3KO74?si=9jmEwzM-hdAPLjeD}{[Video minh họa dự án]}
+	\end{rSubsection}
+
+	\cleardoublepage
+%------------------------------------------------
+	\begin{rSubsection}{Robot dò line phục vụ phân loại hàng hóa theo màu sắc}{Tháng 8/2025 - Tháng 12/2025}{}{}
+		\item Phát triển mô hình 3D hoàn chỉnh và mô phỏng lắp ráp bằng Autodesk Inventor.
+		\item Tạo các bản vẽ lắp 2D tiêu chuẩn cho chế tạo và tích hợp bằng AutoCAD Mechanical.
+		\item Phát triển kiến trúc hệ thống điều khiển, bao gồm quản lý nguồn và tích hợp cảm biến.
+		\item Gia công các chi tiết cơ khí, đi dây hệ thống điện và hoàn thiện robot vận hành đầy đủ.
+		\item Vận hành thành công robot cho bài toán phân loại tự động, đạt điểm A cho dự án.
+		\href{https://drive.google.com/drive/folders/1CFlNMgjGbGK8IcmbCrp2Fd6JL-QAcGzL?usp=sharing}{[Báo cáo và bản vẽ dự án]}
+	\end{rSubsection}
+%----------------------------------------------------------------------------------------
+	\begin{rSubsection}{Thiết kế robot di động ứng dụng tại trung tâm dịch vụ hành chính công}{Tháng 1/2026 - Tháng 6/2026}{Đồ án tốt nghiệp}{}
+		\item Thực hiện tính toán chọn động cơ, phát triển mô hình 3D có thể chế tạo hoàn chỉnh với thiết kế tấm kim loại và tạo bản vẽ gia công tiêu chuẩn cho các quy trình cắt laser và CNC.
+		\item Thiết kế hệ thống điện với thu thập dữ liệu cảm biến, mạch chia áp và cách ly điện vững chắc để đảm bảo an toàn vận hành.
+		\item Lập trình mã nguồn ROS 2 đạt mức sản xuất, sử dụng Node Lifecycle, ros2\_control và Hardware Interfaces tùy chỉnh cho lớp trừu tượng phần cứng thời gian thực ổn định.
+		\item Triển khai lập bản đồ 2D và dựng hồ sơ môi trường bằng SLAM Toolbox. \href{https://youtu.be/kdNlvN76Oms?si=cHyJfi6lVNBtIhF3}{[Video]}
+		\item Triển khai bộ AMCL và Nav2 cho điều hướng tự hành trong nhà, cấu hình A* cho lập kế hoạch quỹ đạo toàn cục và Regulated Pure Pursuit cho bám quỹ đạo cục bộ. \href{https://www.youtube.com/watch?v=PfBajxqzmNw&list=PLIZi6qRKu5Vzvb57zsJ8V_Gm_dWZgDHii&index=1&t=0}{[Video]}
+		\href{https://github.com/hcmutduygit/carrierbot_ws}{[Kho lưu trữ GitHub]}
+		\href{https://drive.google.com/drive/folders/1AG5olQ3HMBePYOrLxZpVu0NmtZW0sTOG?usp=sharing}{[Báo cáo và bản vẽ dự án]}
+	\end{rSubsection}
+%----------------------------------------------------------------------------------------
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%\tACTIVITIES SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Hoạt động}
+
+	\begin{itemize}
+		\item \textbf{Giải thưởng Nghiên cứu khoa học sinh viên EUREKA} (Tháng 10/2025) --- Tham gia cuộc thi nghiên cứu khoa học sinh viên với đề tài "Robot di động hỗ trợ chuyển đổi số trong trường học: Reception Robot" và đạt giải Khuyến khích
+		\item \textbf{Tình nguyện hỗ trợ quầy cơm 2.000 đồng} (Diên Hồng, TP.HCM) --- Chuẩn bị thực phẩm, nấu ăn, phục vụ và dọn dẹp cho người có hoàn cảnh khó khăn
+		\item \textbf{Tổ chức Tết Trung Thu} (Dĩ An, TP.HCM) --- Tổ chức chương trình Trung Thu 2 ngày 1 đêm cho trẻ em tại Trung tâm Nhân đạo Quê Hương
+		\item \textbf{Hiến máu tình nguyện} --- Hiến máu tình nguyện tại Trường Đại học Bách khoa, ĐHQG-HCM		
+		\item \textbf{Dọn dẹp và bảo trì Nghĩa trang Liệt sĩ} --- Tình nguyện dọn dẹp và bảo trì tại Nghĩa trang Liệt sĩ TP.HCM	
+	\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%\tACADEMIC ACHIEVEMENTS SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Thành tích học tập}
+	\textbf{Học bổng khuyến khích học tập} (Học kỳ 2, 2023-2024) \\
+	\textbf{Học bổng Kỹ thuật Cơ khí} (2025-2026) \\
+	\textbf{Nghiên cứu đã công bố - Hội nghị Khoa học trẻ HUTECH 2026: }"Thiết kế hệ thống robot tiếp đón tự hành áp dụng thuật toán đường ngắm", \textit{Công bố: 14/5/2026} \href{https://drive.google.com/drive/u/0/folders/1qjAn4XJIcrC9L10EvguGtEjPL3dB2LYf}{[Xem bài báo]}
+ 
+\end{rSection}
+
+\end{document}
